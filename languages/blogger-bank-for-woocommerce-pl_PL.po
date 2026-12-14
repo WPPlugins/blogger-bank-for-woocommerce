@@ -1,0 +1,128 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Blogger Bank for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blogger-bank-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T09:37:26+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: blogger-bank-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: blogger-bank-for-woocommerce.php
+msgid "Blogger Bank for WooCommerce"
+msgstr "Blogger Bank dla WooCommerce"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: blogger-bank-for-woocommerce.php
+msgid "https://blogger-bank.com/"
+msgstr "https://blogger-bank.com/"
+
+#. Description of the plugin
+#: blogger-bank-for-woocommerce.php
+msgid "Turn your WooCommerce products into influencer campaigns on Blogger Bank: connect the shop, pick a product, and creators apply to promote it."
+msgstr "Zamieniaj produkty z WooCommerce w zlecenia dla twórców w Blogger Bank: połącz sklep, wybierz produkt, a twórcy sami zgłoszą się do promocji."
+
+#. Author of the plugin
+#: blogger-bank-for-woocommerce.php
+#: includes/class-bbwc-admin.php:34
+#: includes/class-bbwc-admin.php:35
+#: includes/class-bbwc-admin.php:97
+msgid "Blogger Bank"
+msgstr "Blogger Bank"
+
+#: includes/class-bbwc-admin.php:100
+msgid "Your shop is connected to Blogger Bank."
+msgstr "Sklep jest połączony z Blogger Bank."
+
+#: includes/class-bbwc-admin.php:102
+msgid "Access was approved, but Blogger Bank could not read your shop yet. Refresh this page in a minute; if it stays like this, connect again."
+msgstr "Dostęp został przyznany, ale Blogger Bank nie odczytał jeszcze sklepu. Odśwież stronę za minutę, a jeśli nic się nie zmieni, połącz sklep ponownie."
+
+#: includes/class-bbwc-admin.php:104
+msgid "Access was not approved, so the shop is not connected."
+msgstr "Dostęp nie został przyznany, więc sklep nie jest połączony."
+
+#: includes/class-bbwc-admin.php:107
+msgid "The shop is disconnected. Blogger Bank no longer has access to it."
+msgstr "Sklep został odłączony. Blogger Bank nie ma już do niego dostępu."
+
+#. translators: %s: date the shop was connected
+#: includes/class-bbwc-admin.php:116
+msgid "Connected since %s"
+msgstr "Połączono %s"
+
+#: includes/class-bbwc-admin.php:121
+msgid "Promote your products with creators"
+msgstr "Promuj produkty z twórcami"
+
+#: includes/class-bbwc-admin.php:122
+msgid "Pick a product, and Blogger Bank turns it into a campaign brief. Creators apply, you choose who promotes it, and you pay only for accepted work."
+msgstr "Wybierz produkt, a Blogger Bank przygotuje z niego zlecenie. Twórcy się zgłaszają, Ty wybierasz, kto go wypromuje, i płacisz tylko za zaakceptowany materiał."
+
+#: includes/class-bbwc-admin.php:125
+msgid "Choose a product"
+msgstr "Wybierz produkt"
+
+#: includes/class-bbwc-admin.php:128
+msgid "Open Blogger Bank"
+msgstr "Otwórz Blogger Bank"
+
+#: includes/class-bbwc-admin.php:131
+msgid "Tip: in Products, hover over a product and click \"Promote with creators\"."
+msgstr "Wskazówka: w Produktach najedź na produkt i kliknij \"Promuj z twórcami\"."
+
+#: includes/class-bbwc-admin.php:133
+msgid "Find creators for your products"
+msgstr "Znajdź twórców dla swoich produktów"
+
+#: includes/class-bbwc-admin.php:135
+msgid "Connect the shop: sign in to Blogger Bank or create a free brand account, then approve read-only access to your products."
+msgstr "Połącz sklep: zaloguj się w Blogger Bank albo załóż bezpłatne konto marki, a potem zezwól na dostęp do produktów tylko do odczytu."
+
+#: includes/class-bbwc-admin.php:136
+msgid "Pick a product: its name, description, photos and link fill the campaign brief for you."
+msgstr "Wybierz produkt: nazwa, opis, zdjęcia i link same trafią do zlecenia."
+
+#: includes/class-bbwc-admin.php:137
+msgid "Choose creators from the ones who apply, and pay only for accepted work."
+msgstr "Wybierz twórców spośród zgłoszeń i płać tylko za zaakceptowany materiał."
+
+#: includes/class-bbwc-admin.php:141
+msgid "Connect to Blogger Bank"
+msgstr "Połącz z Blogger Bank"
+
+#: includes/class-bbwc-admin.php:154
+msgid "Disconnect the shop? Blogger Bank will lose access to your products. Campaigns already published stay in your Blogger Bank account."
+msgstr "Odłączyć sklep? Blogger Bank straci dostęp do produktów. Opublikowane zlecenia zostaną na Twoim koncie Blogger Bank."
+
+#: includes/class-bbwc-admin.php:155
+msgid "Disconnect the shop"
+msgstr "Odłącz sklep"
+
+#: includes/class-bbwc-admin.php:168
+msgid "You are not allowed to do this."
+msgstr "Nie masz uprawnień do tej operacji."
+
+#: includes/class-bbwc-admin.php:196
+msgid "Promote with creators"
+msgstr "Promuj z twórcami"
+
+#: includes/class-bbwc-admin.php:211
+msgid "Settings"
+msgstr "Ustawienia"
+
+#: includes/class-bbwc-admin.php:145
+msgid "WooCommerce will ask you to approve a read-only key and list everything such a key could read. This plugin limits the Blogger Bank key to products and basic shop details: it cannot read orders or customers and cannot change anything in your shop."
+msgstr "WooCommerce poprosi o zgodę na klucz tylko do odczytu i wypisze wszystko, co taki klucz mógłby odczytać. Ta wtyczka ogranicza klucz Blogger Bank do produktów i podstawowych danych sklepu: nie odczyta zamówień ani klientów i niczego w sklepie nie zmieni."
+
+#: includes/class-bbwc-rest.php:67
+msgid "The Blogger Bank key may only read products."
+msgstr "Klucz Blogger Bank może odczytywać tylko produkty."

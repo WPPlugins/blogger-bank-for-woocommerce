@@ -1,0 +1,43 @@
+.bbwc .bbwc-card {
+	max-width: 720px;
+	margin-top: 16px;
+	padding: 24px 28px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+}
+
+.bbwc .bbwc-card h2 {
+	margin-top: 0;
+	font-size: 20px;
+}
+
+.bbwc .bbwc-steps {
+	margin: 0 0 20px 20px;
+	list-style: decimal;
+}
+
+.bbwc .bbwc-steps li {
+	margin-bottom: 8px;
+}
+
+.bbwc .bbwc-status {
+	display: inline-block;
+	margin: 0 0 12px;
+	padding: 2px 10px;
+	border-radius: 999px;
+	font-weight: 600;
+}
+
+.bbwc .bbwc-status--on {
+	color: #00692c;
+	background: #e6f4ea;
+}
+
+.bbwc .button-hero {
+	margin-right: 8px;
+}
+
+.bbwc .bbwc-disconnect {
+	margin-top: 16px;
+}
